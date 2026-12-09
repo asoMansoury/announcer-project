@@ -2,3 +2,4 @@ uv run paython fastapi dev app/main.py
 uv run python -m fastapi dev app/main.py
 uv run python scripts/get_refresh_token.py
 uv run python -m scripts.gmail_check
+uv run watchfiles "python -m app.poller" app .env
